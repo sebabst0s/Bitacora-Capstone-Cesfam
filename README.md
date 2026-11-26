@@ -11,6 +11,8 @@ Proyecto capstone enfocado en automatizar el proceso administrativo de reagendam
 | Alexandra Riquelme | Encargada Documentacion |
 | Benjamín Jordan | Encargado de Datos |
 
+<img width="1600" height="900" alt="Readme" src="https://github.com/user-attachments/assets/9c2dcb24-5259-4cc6-89c6-5beaaf6a3a87" />
+
 ## 🎯 Desafío
 
 Automatizar el proceso de reagendamiento de horas médicas en CESFAM Providencia, reduciendo la carga administrativa manual y disminuyendo la tasa de inasistencia mediante un prototipo digital desacoplado de los sistemas clínicos reales.
@@ -32,5 +34,7 @@ Automatizar el proceso de reagendamiento de horas médicas en CESFAM Providencia
 - [Sesión 13 — Actividad del marshmallow y presentación del pitch](sesiones/S13.md)
 - [Sesión 14 — Actividad del huevo, solución final y prototipo inicial](sesiones/S14.md)
 - [Sesión 15 — Segundo avance y tutorías por equipo](sesiones/S15.md)
+  
+  
 
 
