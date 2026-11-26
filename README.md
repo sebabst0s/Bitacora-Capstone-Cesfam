@@ -26,5 +26,11 @@ Automatizar el proceso de reagendamiento de horas médicas en CESFAM Providencia
 - [Sesion 07 - Visita Hub](sesiones/S07.md)
 - [Sesion 08 - Reflexión con los datos del CESFAM](sesiones/S08.md)
 - [Sesion 09 - Nuevas dudas y consultas al CESFAM](sesiones/S09.md)
+- [Sesión 10 — Paro y propuesta de 3 soluciones](sesiones/S10.md)
+- [Sesión 11 — Materiales necesarios](sesiones/S11.md)
+- [Sesión 12 — Preparación del pitch](sesiones/S12.md)
+- [Sesión 13 — Actividad del marshmallow y presentación del pitch](sesiones/S13.md)
+- [Sesión 14 — Actividad del huevo, solución final y prototipo inicial](sesiones/S14.md)
+- [Sesión 15 — Segundo avance y tutorías por equipo](sesiones/S15.md)
 
 
